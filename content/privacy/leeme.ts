@@ -23,7 +23,8 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "The documents you import (PDF, Word, PowerPoint, EPUB books and other text formats, or pasted text), including the ones you open, share or drag from other apps, their processed text, their author, a small picture of their cover, a code calculated from the text that tells whether you already had it, and your listening progress.",
+                "The documents you import (PDF, Word, PowerPoint, EPUB books and other text formats, or pasted text), including the ones you open, share or drag from other apps, their processed text, their author, a small picture of their cover, the figures and tables they have, a code calculated from the text that tells whether you already had it, and your listening progress.",
+                "What you imported and haven’t saved yet, with your corrections. After 7 days without you touching it, it’s deleted the next time you open the app.",
                 "Your playlists, with the exam date if you add one; the sentences you bookmark, what you marked them for and the notes you add to them; and, if you use the review cards, which ones you knew and when each one comes back.",
                 "Your replacement dictionary and your settings.",
                 "If you choose your own background music, a copy of that file.",
@@ -39,6 +40,7 @@ const leeme: LegalDocument = {
           body: [
             "To read aloud, Léeme passes the text to your phone’s text-to-speech engine. The engine is a separate app (for example, Google’s) and has its own privacy policy.",
             "Léeme only offers the voices the engine reports as installed on the phone and available offline; voices that need the internet aren’t shown, either for listening or for exporting. According to what the engine reports, those voices turn the text into speech on the phone. To download new voices, the engine may need the internet: that download is done by the engine, not by Léeme.",
+            "To tell you what each voice is like (deep or high, calm or brisk), the app has it say a sample, measures it on the phone and deletes the recording.",
           ],
         },
         {
@@ -125,7 +127,8 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "Los documentos que importás (PDF, Word, PowerPoint, libros EPUB y otros formatos de texto, o texto pegado), también los que abrís, compartís o arrastrás desde otras apps, su texto procesado, su autor, una imagen chica de su portada, un código calculado a partir del texto para saber si ya lo tenías, y tu progreso de escucha.",
+                "Los documentos que importás (PDF, Word, PowerPoint, libros EPUB y otros formatos de texto, o texto pegado), también los que abrís, compartís o arrastrás desde otras apps, su texto procesado, su autor, una imagen chica de su portada, las figuras y las tablas que tengan, un código calculado a partir del texto para saber si ya lo tenías, y tu progreso de escucha.",
+                "Lo que importaste y todavía no guardaste, con tus correcciones. Si pasan 7 días sin que lo toques, se borra la próxima vez que abrís la app.",
                 "Tus listas de reproducción, con la fecha del examen si la ponés; las oraciones que marcás, para qué las marcaste y las notas que les agregás; y, si usás las tarjetas de repaso, cuáles sabías y cuándo vuelve cada una.",
                 "Tu diccionario de reemplazos y tus ajustes.",
                 "Si elegís tu propia música de fondo, una copia de ese archivo.",
@@ -141,6 +144,7 @@ const leeme: LegalDocument = {
           body: [
             "Para leer en voz alta, Léeme le pasa el texto al motor de voz de tu teléfono. El motor es otra app (por ejemplo, la de Google) y tiene su propia política de privacidad.",
             "Léeme solo ofrece las voces que el motor indica como instaladas en el teléfono y disponibles sin conexión; las voces que requieren internet no aparecen, ni para escuchar ni para exportar. Según lo que informa el motor, esas voces convierten el texto en voz dentro del teléfono. Para descargar voces nuevas, el motor puede necesitar internet: esa descarga la hace el motor, no Léeme.",
+            "Para decirte cómo es cada voz (grave o aguda, pausada o ágil), la app le hace decir una muestra, la mide en el teléfono y borra la grabación.",
           ],
         },
         {
