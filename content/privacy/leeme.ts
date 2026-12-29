@@ -3,7 +3,7 @@ import type { LegalDocument } from "@/lib/types";
 const leeme: LegalDocument = {
   slug: "leeme",
   appName: "Léeme",
-  lastUpdated: "2026-11-12",
+  lastUpdated: "2026-12-29",
   content: {
     en: {
       title: "Privacy Policy",
@@ -23,13 +23,14 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "The documents you import (PDF, Word, EPUB books, text or pasted text), including the ones you open, share or drag from other apps, their processed text and your listening progress.",
-                "Your playlists, the sentences you mark, your replacement dictionary and your settings.",
+                "The documents you import (PDF, Word, PowerPoint, EPUB books and other text formats, or pasted text), including the ones you open, share or drag from other apps, their processed text, their author, a small picture of their cover, a code calculated from the text that tells whether you already had it, and your listening progress.",
+                "Your playlists, with the exam date if you add one; the sentences you bookmark, what you marked them for and the notes you add to them; and, if you use the review cards, which ones you knew and when each one comes back.",
+                "Your replacement dictionary and your settings.",
                 "If you choose your own background music, a copy of that file.",
                 "The audio files you export.",
               ],
             },
-            "If you import photos, the app only uses them to read their text on your phone and deletes them as soon as it has.",
+            "If you import photos, the app only uses them to read their text on your phone and deletes them as soon as it has. If you import a PDF with a password, the app uses it once to open the file and doesn’t store it; the document keeps a copy of the PDF that no longer asks for it.",
             "Everything stays in the app’s private storage, which Android doesn’t let other apps into. No one else has access to it, except what you choose to share or save outside the app (for example, an audio file in the Music folder or a backup in a place you pick). Android doesn’t include this data in its cloud backups or move it to a new phone. The backup you export is an unencrypted .zip file: keep it somewhere only you can reach.",
           ],
         },
@@ -41,10 +42,16 @@ const leeme: LegalDocument = {
           ],
         },
         {
-          heading: "Playback controls and Android Auto",
+          heading: "Movement",
           body: [
-            "While you listen, Android shows the title of what’s playing in the notification, on the lock screen and on whatever controls playback, such as your headphones, a watch or other control apps.",
-            "If you connect your phone to a car with Android Auto, the car shows the titles of your library and your playlists so you can choose what to listen to. If you ask for a document by voice, the voice assistant (for example, Google’s) understands what you say and passes the search text to Léeme, which looks for it on the phone. Android Auto and the assistant are governed by their own privacy policies.",
+            "With the sleep timer on, you can shake the phone while the voice fades out to add more time. For that, Léeme uses the phone’s movement sensor only during the timer’s last 15 seconds, and stores nothing of what it measures.",
+          ],
+        },
+        {
+          heading: "Playback controls, widget and Android Auto",
+          body: [
+            "While you listen, Android shows the title, chapter and cover of what’s playing in the notification, on the lock screen and on whatever controls playback, such as your headphones, a watch or other control apps. If you add the widget to your home screen, it shows the title, the cover and how much is left of the last document you listened to.",
+            "If you connect your phone to a car with Android Auto, the car shows the titles and covers of your library and your playlists so you can choose what to listen to. If you ask for a document by voice, the voice assistant (for example, Google’s) understands what you say and passes the search text to Léeme, which looks for it on the phone. Android Auto and the assistant are governed by their own privacy policies.",
           ],
         },
         {
@@ -85,7 +92,7 @@ const leeme: LegalDocument = {
         {
           heading: "How to delete your data",
           body: [
-            "You can delete documents, playlists and audio files from the app. If you uninstall Léeme, Android deletes all its data from the phone. Backups and audio files you saved outside the app stay where you saved them.",
+            "You can delete documents, playlists and audio files from the app. A deleted document stays in the app’s trash for 30 days, in case you change your mind, and is then deleted automatically; to delete it sooner, empty the trash in Settings → Storage → Trash. If you uninstall Léeme, Android deletes all its data from the phone. Backups and audio files you saved outside the app stay where you saved them.",
           ],
         },
         {
@@ -118,13 +125,14 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "Los documentos que importás (PDF, Word, libros EPUB, texto o texto pegado), también los que abrís, compartís o arrastrás desde otras apps, su texto procesado y tu progreso de escucha.",
-                "Tus listas de reproducción, las oraciones que marcás, tu diccionario de reemplazos y tus ajustes.",
+                "Los documentos que importás (PDF, Word, PowerPoint, libros EPUB y otros formatos de texto, o texto pegado), también los que abrís, compartís o arrastrás desde otras apps, su texto procesado, su autor, una imagen chica de su portada, un código calculado a partir del texto para saber si ya lo tenías, y tu progreso de escucha.",
+                "Tus listas de reproducción, con la fecha del examen si la ponés; las oraciones que marcás, para qué las marcaste y las notas que les agregás; y, si usás las tarjetas de repaso, cuáles sabías y cuándo vuelve cada una.",
+                "Tu diccionario de reemplazos y tus ajustes.",
                 "Si elegís tu propia música de fondo, una copia de ese archivo.",
                 "Los audios que exportes.",
               ],
             },
-            "Si importás fotos, la app solo las usa para leer su texto en el teléfono y las borra apenas lo lee.",
+            "Si importás fotos, la app solo las usa para leer su texto en el teléfono y las borra apenas lo lee. Si importás un PDF con contraseña, la app la usa una vez para abrirlo y no la guarda; el documento conserva una copia del PDF que ya no la pide.",
             "Todo queda en el almacenamiento privado de la app, al que Android no deja entrar a otras apps. Nadie más tiene acceso, salvo lo que vos decidas compartir o guardar fuera de ella (por ejemplo, un audio en la carpeta Música o una copia de seguridad en el lugar que elijas). Android no incluye estos datos en sus copias de seguridad en la nube ni los pasa a un teléfono nuevo. La copia de seguridad que exportás es un archivo .zip sin cifrar: guardala donde solo vos tengas acceso.",
           ],
         },
@@ -136,10 +144,16 @@ const leeme: LegalDocument = {
           ],
         },
         {
-          heading: "Controles de reproducción y Android Auto",
+          heading: "Movimiento",
           body: [
-            "Mientras escuchás, Android muestra el título de lo que suena en la notificación, en la pantalla de bloqueo y en lo que controla la reproducción, como tus auriculares, un reloj u otras apps de controles.",
-            "Si conectás el teléfono a un auto con Android Auto, el auto muestra los títulos de tu biblioteca y de tus listas para que elijas qué escuchar. Si pedís un apunte por voz, el asistente de voz (por ejemplo, el de Google) entiende lo que decís y le pasa a Léeme el texto de la búsqueda, que Léeme busca en el teléfono. Android Auto y el asistente se rigen por sus propias políticas de privacidad.",
+            "Con el temporizador puesto, podés sacudir el teléfono mientras la voz se apaga para sumarle tiempo. Para eso, Léeme usa el sensor de movimiento solo en los últimos 15 segundos del temporizador, y no guarda nada de lo que mide.",
+          ],
+        },
+        {
+          heading: "Controles de reproducción, widget y Android Auto",
+          body: [
+            "Mientras escuchás, Android muestra el título, el capítulo y la portada de lo que suena en la notificación, en la pantalla de bloqueo y en lo que controla la reproducción, como tus auriculares, un reloj u otras apps de controles. Si ponés el widget en la pantalla de inicio, ahí se ven el título, la portada y cuánto te falta del último documento que escuchaste.",
+            "Si conectás el teléfono a un auto con Android Auto, el auto muestra los títulos y las portadas de tu biblioteca y de tus listas para que elijas qué escuchar. Si pedís un apunte por voz, el asistente de voz (por ejemplo, el de Google) entiende lo que decís y le pasa a Léeme el texto de la búsqueda, que Léeme busca en el teléfono. Android Auto y el asistente se rigen por sus propias políticas de privacidad.",
           ],
         },
         {
@@ -180,7 +194,7 @@ const leeme: LegalDocument = {
         {
           heading: "Cómo borrar tus datos",
           body: [
-            "Podés eliminar documentos, listas y audios desde la app. Si desinstalás Léeme, Android borra todos sus datos del teléfono. Las copias de seguridad y los audios que hayas guardado fuera de la app quedan donde los guardaste.",
+            "Podés eliminar documentos, listas y audios desde la app. Un documento eliminado queda 30 días en la papelera de la app, por si te arrepentís, y después se borra solo; para borrarlo antes, vaciala en Ajustes → Almacenamiento → Papelera. Si desinstalás Léeme, Android borra todos sus datos del teléfono. Las copias de seguridad y los audios que hayas guardado fuera de la app quedan donde los guardaste.",
           ],
         },
         {
