@@ -3,7 +3,7 @@ import type { LegalDocument } from "@/lib/types";
 const leeme: LegalDocument = {
   slug: "leeme",
   appName: "Léeme",
-  lastUpdated: "2026-11-12",
+  lastUpdated: "2026-12-29",
   content: {
     en: {
       title: "Terms of Service",
@@ -23,7 +23,7 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "It imports notes (pasted text, PDF, Word, EPUB books, TXT or photos), cleans them up and reads them aloud with the text-to-speech engine installed on your phone. It can also save the reading as an audio file.",
+                "It imports notes (pasted text, PDF, Word, PowerPoint, EPUB books, ODT, RTF, Markdown, saved web pages, TXT or photos), cleans them up and reads them aloud with the text-to-speech engine installed on your phone. It can also save the reading as an audio file.",
                 "It is free: every feature is available without paying.",
                 "It has no accounts, servers, ads or usage analytics, and it has no permission to connect to the internet.",
                 "The voice comes from your phone’s text-to-speech engine, which is a separate app. Léeme only offers the voices the engine reports as installed on the phone and available offline; voices that need the internet aren’t shown. That’s why reading aloud and exporting work without internet. To download new voices, the engine itself may need a connection.",
@@ -152,7 +152,7 @@ const leeme: LegalDocument = {
           body: [
             {
               list: [
-                "Importa apuntes (texto pegado, PDF, Word, libros EPUB, TXT o fotos), los limpia y los lee en voz alta con el motor de voz instalado en tu teléfono. También puede guardar la lectura como un archivo de audio.",
+                "Importa apuntes (texto pegado, PDF, Word, PowerPoint, libros EPUB, ODT, RTF, Markdown, páginas web guardadas, TXT o fotos), los limpia y los lee en voz alta con el motor de voz instalado en tu teléfono. También puede guardar la lectura como un archivo de audio.",
                 "Es gratuita: todas sus funciones están disponibles sin pagar.",
                 "No tiene cuentas, servidores, publicidad ni estadísticas de uso, y no tiene permiso para conectarse a internet.",
                 "La voz la pone el motor de voz de tu teléfono, que es otra app. Léeme solo ofrece las voces que el motor indica como instaladas en el teléfono y disponibles sin conexión; las que requieren internet no aparecen. Por eso la lectura y la exportación funcionan sin internet. Para descargar voces nuevas, el motor sí puede necesitar conexión.",
