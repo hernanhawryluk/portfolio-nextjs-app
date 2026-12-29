@@ -25,6 +25,7 @@ const leeme: LegalDocument = {
               list: [
                 "The documents you import (PDF, Word, PowerPoint, EPUB books and other text formats, or pasted text), including the ones you open, share or drag from other apps, their processed text, their author, a small picture of their cover, the figures and tables they have, a code calculated from the text that tells whether you already had it, and your listening progress.",
                 "What you imported and haven’t saved yet, with your corrections. After 7 days without you touching it, it’s deleted the next time you open the app.",
+                "Where you were in each document and the name of the last voice that read in each language, to show them as soon as you open it.",
                 "Your playlists, with the exam date if you add one; the sentences you bookmark, what you marked them for and the notes you add to them; and, if you use the review cards, which ones you knew and when each one comes back.",
                 "Your replacement dictionary and your settings.",
                 "If you choose your own background music, a copy of that file.",
@@ -32,7 +33,22 @@ const leeme: LegalDocument = {
               ],
             },
             "If you import photos, the app only uses them to read their text on your phone and deletes them as soon as it has. If you import a PDF with a password, the app uses it once to open the file and doesn’t store it; the document keeps a copy of the PDF that no longer asks for it.",
+            "If you choose “Listen with Léeme” on a text you selected in another app, Léeme receives it to read it to you. It doesn’t store it unless you tap “Save to the library”.",
             "Everything stays in the app’s private storage, which Android doesn’t let other apps into. No one else has access to it, except what you choose to share or save outside the app (for example, an audio file in the Music folder or a backup in a place you pick). Android doesn’t include this data in its cloud backups or move it to a new phone. The backup you export is an unencrypted .zip file: keep it somewhere only you can reach.",
+          ],
+        },
+        {
+          heading: "What you send to other apps",
+          body: [
+            "Nothing leaves Léeme unless you choose it, each time:",
+            {
+              list: [
+                "**Defining or translating a word:** the app shows the dictionaries and translators you have installed. The word goes only to the one you pick, which may use the internet and is governed by its own policy.",
+                "**Sharing a bookmark as an image:** the image is made on your phone with the sentence, the title and the colors of the cover, and goes only to the app you pick. A temporary copy stays in Léeme until you share another one or delete the temporary files.",
+                "**Sharing bookmarks as text or an exported audio file:** likewise, only to the app you pick.",
+                "**Sharing a playlist:** the app makes an EPUB book on your phone with the text of all its documents, their titles, authors and covers, and the name of the playlist. Your bookmarks and notes are included only if you leave them on. The original files and where you were in them aren’t. Whoever gets it can read everything in it. A temporary copy stays in Léeme until you share another playlist or delete the temporary files.",
+              ],
+            },
           ],
         },
         {
@@ -83,6 +99,7 @@ const leeme: LegalDocument = {
                 "**Notifications:** to let you know when an audio file has finished being created.",
                 "**Foreground services:** to keep reading with the screen off and to create audio files in the background.",
                 "**Keep the phone awake:** so reading doesn’t stop during the silences between sentences with the screen off.",
+                "**Vibrate:** if you choose to have the voice wait at the end of each chapter so you can retell it in your own words, to let you know even if you’re not looking.",
                 "**Run at startup:** to resume creating an audio file that was pending when the phone restarted.",
                 "**View network state:** added by the Android libraries the app uses to play audio and to work in the background. It only tells whether there’s a connection; it doesn’t allow connecting.",
                 "**Storage (Android 8 and 9 only):** to save audio files to the Music folder.",
@@ -129,6 +146,7 @@ const leeme: LegalDocument = {
               list: [
                 "Los documentos que importás (PDF, Word, PowerPoint, libros EPUB y otros formatos de texto, o texto pegado), también los que abrís, compartís o arrastrás desde otras apps, su texto procesado, su autor, una imagen chica de su portada, las figuras y las tablas que tengan, un código calculado a partir del texto para saber si ya lo tenías, y tu progreso de escucha.",
                 "Lo que importaste y todavía no guardaste, con tus correcciones. Si pasan 7 días sin que lo toques, se borra la próxima vez que abrís la app.",
+                "Por dónde ibas en cada documento y el nombre de la última voz que leyó en cada idioma, para mostrarlos apenas lo abrís.",
                 "Tus listas de reproducción, con la fecha del examen si la ponés; las oraciones que marcás, para qué las marcaste y las notas que les agregás; y, si usás las tarjetas de repaso, cuáles sabías y cuándo vuelve cada una.",
                 "Tu diccionario de reemplazos y tus ajustes.",
                 "Si elegís tu propia música de fondo, una copia de ese archivo.",
@@ -136,7 +154,22 @@ const leeme: LegalDocument = {
               ],
             },
             "Si importás fotos, la app solo las usa para leer su texto en el teléfono y las borra apenas lo lee. Si importás un PDF con contraseña, la app la usa una vez para abrirlo y no la guarda; el documento conserva una copia del PDF que ya no la pide.",
+            "Si elegís «Escuchar con Léeme» en un texto que seleccionaste en otra app, Léeme lo recibe para leértelo. No lo guarda, salvo que toques «Guardar en la biblioteca».",
             "Todo queda en el almacenamiento privado de la app, al que Android no deja entrar a otras apps. Nadie más tiene acceso, salvo lo que vos decidas compartir o guardar fuera de ella (por ejemplo, un audio en la carpeta Música o una copia de seguridad en el lugar que elijas). Android no incluye estos datos en sus copias de seguridad en la nube ni los pasa a un teléfono nuevo. La copia de seguridad que exportás es un archivo .zip sin cifrar: guardala donde solo vos tengas acceso.",
+          ],
+        },
+        {
+          heading: "Lo que mandás a otras apps",
+          body: [
+            "Nada sale de Léeme si no lo elegís vos, cada vez:",
+            {
+              list: [
+                "**Definir o traducir una palabra:** la app te muestra los diccionarios y traductores que tenés instalados. La palabra va solo al que elijas, que puede usar internet y se rige por su propia política.",
+                "**Compartir un marcador como imagen:** la imagen se arma en el teléfono con la oración, el título y los colores de la portada, y va solo a la app que elijas. Una copia temporal queda en Léeme hasta que compartas otra o borres los temporales.",
+                "**Compartir marcadores como texto o un audio exportado:** también, solo a la app que elijas.",
+                "**Compartir una lista:** la app arma en el teléfono un libro EPUB con el texto de todos sus documentos, sus títulos, autores y portadas, y el nombre de la lista. Tus marcadores y tus notas van solo si los dejás prendidos. No van los archivos originales ni por dónde ibas. Quien lo reciba puede leer todo lo que tiene. Una copia temporal queda en Léeme hasta que compartas otra lista o borres los temporales.",
+              ],
+            },
           ],
         },
         {
@@ -187,6 +220,7 @@ const leeme: LegalDocument = {
                 "**Notificaciones:** para avisarte cuándo termina de generarse un audio.",
                 "**Servicios en primer plano:** para seguir leyendo con la pantalla apagada y para generar audios en segundo plano.",
                 "**Mantener el teléfono activo:** para que la lectura no se corte en los silencios entre oraciones con la pantalla apagada.",
+                "**Vibrar:** si elegís que la voz espere al final de cada capítulo para que lo cuentes con tus palabras, para avisarte aunque no estés mirando.",
                 "**Ejecutarse al iniciar el teléfono:** para retomar la generación de un audio que quedó pendiente al reiniciarlo.",
                 "**Ver el estado de la red:** lo suman las bibliotecas de Android que usa la app para reproducir y para trabajar en segundo plano. Solo deja saber si hay conexión; no permite conectarse.",
                 "**Almacenamiento (solo Android 8 y 9):** para guardar audios en la carpeta Música.",
