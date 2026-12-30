@@ -3,7 +3,7 @@ import type { LegalDocument } from "@/lib/types";
 const leeme: LegalDocument = {
   slug: "leeme",
   appName: "Léeme",
-  lastUpdated: "2026-12-29",
+  lastUpdated: "2026-12-30",
   content: {
     en: {
       title: "Privacy Policy",
@@ -32,7 +32,7 @@ const leeme: LegalDocument = {
                 "The audio files you export.",
               ],
             },
-            "If you import photos, the app only uses them to read their text on your phone and deletes them as soon as it has. If you import a PDF with a password, the app uses it once to open the file and doesn’t store it; the document keeps a copy of the PDF that no longer asks for it.",
+            "If you import photos, the app only uses them to read their text on your phone and deletes them as soon as it has. If you choose a photo as the cover of a document, it keeps a small copy with that document, and deletes it with it. If you import a PDF with a password, the app uses it once to open the file and doesn’t store it; the document keeps a copy of the PDF that no longer asks for it.",
             "If you choose “Listen with Léeme” on a text you selected in another app, Léeme receives it to read it to you. It doesn’t store it unless you tap “Save to the library”.",
             "Everything stays in the app’s private storage, which Android doesn’t let other apps into. No one else has access to it, except what you choose to share or save outside the app (for example, an audio file in the Music folder or a backup in a place you pick). Android doesn’t include this data in its cloud backups or move it to a new phone. The backup you export is an unencrypted .zip file: keep it somewhere only you can reach.",
           ],
@@ -153,7 +153,7 @@ const leeme: LegalDocument = {
                 "Los audios que exportes.",
               ],
             },
-            "Si importás fotos, la app solo las usa para leer su texto en el teléfono y las borra apenas lo lee. Si importás un PDF con contraseña, la app la usa una vez para abrirlo y no la guarda; el documento conserva una copia del PDF que ya no la pide.",
+            "Si importás fotos, la app solo las usa para leer su texto en el teléfono y las borra apenas lo lee. Si elegís una foto como portada de un documento, guarda una copia chica con ese documento, y se borra con él. Si importás un PDF con contraseña, la app la usa una vez para abrirlo y no la guarda; el documento conserva una copia del PDF que ya no la pide.",
             "Si elegís «Escuchar con Léeme» en un texto que seleccionaste en otra app, Léeme lo recibe para leértelo. No lo guarda, salvo que toques «Guardar en la biblioteca».",
             "Todo queda en el almacenamiento privado de la app, al que Android no deja entrar a otras apps. Nadie más tiene acceso, salvo lo que vos decidas compartir o guardar fuera de ella (por ejemplo, un audio en la carpeta Música o una copia de seguridad en el lugar que elijas). Android no incluye estos datos en sus copias de seguridad en la nube ni los pasa a un teléfono nuevo. La copia de seguridad que exportás es un archivo .zip sin cifrar: guardala donde solo vos tengas acceso.",
           ],
